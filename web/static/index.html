@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hangman · Strategy Lab</title><link rel="stylesheet" href="/style.css"><script src="/lab.js" defer></script></head>
+<body><header><div class="brand"><span class="mark" aria-hidden="true">H</span> Hangman</div><a href="/assignment/index.html?python">Weighted assignment lab →</a></header>
+<main><h1>Strategy lab<span>.</span></h1><p class="intro">Watch a strategy solve the word, one letter at a time.</p>
+<div class="layout"><section class="board" aria-label="Game board"><div class="bar"><strong>Game board</strong><span id="status" role="status">Loading</span></div>
+<div class="drawing"><canvas id="figure" width="640" height="460" aria-hidden="true"></canvas></div>
+<div class="word"><span class="label" id="wordLabel">Hidden word</span><div id="pattern" aria-live="polite"></div></div></section>
+<aside><section class="controls"><h2>Round controls</h2><label class="label" for="strategy">Strategy</label><select id="strategy"></select>
+<div class="metrics"><div><span class="label">Guesses</span><b id="count">0</b></div><div><span class="label">Misses</span><b><span id="misses">0</span><small> / 6</small></b></div></div>
+<button id="step" class="primary">Next guess <span>→</span></button><button id="auto">Auto-play</button><button id="fresh" class="plain">↻ &nbsp; New round</button></section>
+<p id="error" role="alert" hidden></p></aside></div>
+<section class="history"><div class="historyTitle"><h2>Guess history</h2><div class="legend"><span>Hit</span><span>Miss</span></div></div><div id="history"></div></section>
+</main></body></html>
