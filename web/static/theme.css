@@ -1,0 +1,46 @@
+:root, :root[data-theme="pink"] {
+  color-scheme: light;
+  --bg: #fff0f5;
+  --surface: #fff;
+  --line: #efc0d0;
+  --control-border: #a96580;
+  --text: #432534;
+  --muted: #75495d;
+  --accent: #674653;
+  --accent-fill: #ffaad4;
+  --on-accent: #382731;
+  --blush: #ffb9dc;
+  --selection: #ffdbed;
+  --error: #9f1833;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #141414;
+  --surface: #212121;
+  --line: #393939;
+  --control-border: #686868;
+  --text: #f2f2f2;
+  --muted: #b5b5b5;
+  --accent: #ececec;
+  --on-accent: #181818;
+  --error: #ffb2a1;
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #fafafa;
+  --surface: #fff;
+  --line: #d3d3d3;
+  --control-border: #858585;
+  --text: #202020;
+  --muted: #565656;
+  --accent: #343434;
+  --on-accent: #fff;
+  --error: #9e301c;
+}
+.theme-picker {display:inline-flex;align-items:center;gap:2px;margin-left:auto}
+.theme-picker button {
+  display:grid;place-items:center;width:30px;height:30px;padding:0;
+  color:var(--muted);background:transparent;border:1px solid transparent;border-radius:50%;
+}
+.theme-picker button[aria-pressed="true"] {color:var(--on-accent);background:var(--accent-fill,var(--accent))}
+.theme-picker svg {width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
